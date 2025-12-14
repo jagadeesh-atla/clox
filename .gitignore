@@ -1,0 +1,4 @@
+bin/
+obj/
+.clangd
+.clang-format
